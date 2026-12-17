@@ -10,7 +10,7 @@ namespace ERP_Application
     public partial class FormNota : Form
     {
         Form1 frmMain;
-        private string connString = "Server=localhost;Database=toko_db;Uid=root;Pwd=;";
+        private string connString = DbConfig.GetConnectionString();
 
         public FormNota()
         {
