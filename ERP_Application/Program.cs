@@ -16,6 +16,7 @@ namespace ERP_Application
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
+            DbConfig.Load();
             Application.Run(new Form1());
         }
     }
